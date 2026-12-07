@@ -269,7 +269,7 @@
       "newPatients": 274,
       "revisitPatients": 71,
       "inPatients": null,
-      "communityOutreach": null,
+      "communityOutreach": 49,
       "mobileDentalClinic": null
     },
     "2026-11-18": {
@@ -285,7 +285,7 @@
       "newPatients": 242,
       "revisitPatients": 80,
       "inPatients": null,
-      "communityOutreach": null,
+      "communityOutreach": 41,
       "mobileDentalClinic": null
     },
       "2026-11-20": {
@@ -293,7 +293,7 @@
       "newPatients": 243,
       "revisitPatients": 93,
       "inPatients": null,
-      "communityOutreach": null,
+      "communityOutreach": 41,
       "mobileDentalClinic": null
     },
       "2026-11-21": {
@@ -309,7 +309,7 @@
       "newPatients": 255,
       "revisitPatients": 85,
       "inPatients": null,
-      "communityOutreach": null,
+      "communityOutreach": 55,
       "mobileDentalClinic": null
     },
      "2026-11-25": {
@@ -317,13 +317,61 @@
       "newPatients": 304,
       "revisitPatients": 73,
       "inPatients": null,
-      "communityOutreach": null,
+      "communityOutreach": 5,
       "mobileDentalClinic": null
     },
      "2026-11-26": {
       "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
       "newPatients": 245,
       "revisitPatients": 79,
+      "inPatients": null,
+      "communityOutreach": null,
+      "mobileDentalClinic": null
+    },
+     "2026-11-27": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 256,
+      "revisitPatients": 83,
+      "inPatients": null,
+      "communityOutreach": 47,
+      "mobileDentalClinic": null
+    },
+     "2026-11-30": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 410,
+      "revisitPatients": 81,
+      "inPatients": null,
+      "communityOutreach": 4,
+      "mobileDentalClinic": null
+    },
+     "2026-12-01": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 324,
+      "revisitPatients": 94,
+      "inPatients": null,
+      "communityOutreach": 5,
+      "mobileDentalClinic": null
+    },
+    "2026-12-02": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 227,
+      "revisitPatients": 58,
+      "inPatients": null,
+      "communityOutreach": 5,
+      "mobileDentalClinic": null
+    },
+    "2026-12-03": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 259,
+      "revisitPatients": 69,
+      "inPatients": null,
+      "communityOutreach": 4,
+      "mobileDentalClinic": null
+    },
+    "2026-12-04": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 242,
+      "revisitPatients": 70,
       "inPatients": null,
       "communityOutreach": null,
       "mobileDentalClinic": null
@@ -406,6 +454,7 @@
         "Any other": null
       }
     },
+  
     "2026-10": {
       "Oral Medicine (excluding CPR new patients)": {
         "Total": 5355
@@ -479,6 +528,82 @@
         "Cytology samples processed": 36,
         "Tissue samples received": 15,
         "Tissue samples processed": 15,
+        "Any other": 0
+      }
+    },
+    "2026-11": {
+      "Oral Medicine (excluding CPR new patients)": {
+        "Total": 4947
+      },
+      "Oral & Maxillofacial Radiology": {
+        "Periapical": 3938,
+        "Bitewing": 20,
+        "Occlusal": 12,
+        "Panoramic": 212,
+        "Cephalograms": 38,
+        "Extra-oral": 471,
+        "CBCT": 221,
+        "Any other imaging": null
+      },
+      "Periodontology": {
+        "Non-surgical": 803,
+        "Surgical": 45,
+        "Implant-related procedures": 7,
+        "Any other": 39
+      },
+      "Prosthodontics and Crown & Bridge": {
+        "Complete denture procedures": 200,
+        "Removable partial denture procedures": 300,
+        "Fixed partial denture procedures": 775,
+        "Implant-related procedures": 56,
+        "Maxillofacial prosthesis procedures": 3
+      },
+      "Pediatric & Preventive Dentistry": {
+        "Restorative procedures": 45,
+        "Interceptive procedures": null,
+        "Preventive procedures": null,
+        "Endodontic procedures": 155,
+        "Oral prophylaxis": null,
+        "Trauma management": null,
+        "Conscious sedation": null,
+        "Procedures under GA": null,
+        "Extraction": 73
+      },
+      "Orthodontics": {
+        "Patient assessment": 852,
+        "Removable orthodontics": 620,
+        "Myofunctional orthodontics": 6,
+        "Fixed orthodontics": 226,
+        "Any other": 6
+      },
+      "Oral & Maxillo-facial Surgery": {
+        "Exodontia": 934,
+        "Minor surgeries": 68,
+        "Major surgeries": 8,
+        "Implant-related procedures": 20,
+        "Any other": null
+      },
+      "Dental Public Health": {
+        "Preventive procedures": 863,
+        "Oral health education": 177,
+        "Outreach": 96,
+        "Any other": 16
+      },
+      "Conservative Dentistry & Endodontics": {
+        "Restorative procedures": 1973,
+        "Endodontic procedures": 1902,
+        "Surgical endodontic procedures": 10,
+        "Any other": 79
+      },
+      "Oral Pathology & Microbiology": {
+        "Blood samples received": 210,
+        "Blood samples processed": 210,
+        "Microbiology samples received": 0,
+        "Microbiology samples processed": 0,
+        "Cytology samples received": 37,
+        "Cytology samples processed": 37,
+        "Tissue samples received": 24,
+        "Tissue samples processed": 24,
         "Any other": 0
       }
     }
