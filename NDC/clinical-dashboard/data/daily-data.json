@@ -373,7 +373,31 @@
       "newPatients": 242,
       "revisitPatients": 70,
       "inPatients": null,
+      "communityOutreach": 6,
+      "mobileDentalClinic": null
+    },
+    "2026-12-05": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 192,
+      "revisitPatients": 60,
+      "inPatients": null,
       "communityOutreach": null,
+      "mobileDentalClinic": null
+    },
+    "2026-12-07": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 329,
+      "revisitPatients": 77,
+      "inPatients": null,
+      "communityOutreach": 4,
+      "mobileDentalClinic": null
+    },
+    "2026-12-08": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 282,
+      "revisitPatients": 80,
+      "inPatients": null,
+      "communityOutreach": 3,
       "mobileDentalClinic": null
     }
   },
