@@ -399,6 +399,70 @@
       "inPatients": null,
       "communityOutreach": 3,
       "mobileDentalClinic": null
+    },
+    "2026-12-09": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 273,
+      "revisitPatients": 84,
+      "inPatients": null,
+      "communityOutreach": 4,
+      "mobileDentalClinic": null
+    },
+    "2026-12-10": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 265,
+      "revisitPatients": 88,
+      "inPatients": null,
+      "communityOutreach": 4,
+      "mobileDentalClinic": null
+    },
+    "2026-12-11": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 298,
+      "revisitPatients": 61,
+      "inPatients": null,
+      "communityOutreach": 6,
+      "mobileDentalClinic": null
+    },
+    "2026-12-14": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 445,
+      "revisitPatients": 75,
+      "inPatients": null,
+      "communityOutreach": 8,
+      "mobileDentalClinic": null
+    },
+    "2026-12-15": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 265,
+      "revisitPatients": 79,
+      "inPatients": null,
+      "communityOutreach": null,
+      "mobileDentalClinic": null
+    },
+    "2026-12-16": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 267,
+      "revisitPatients": 78,
+      "inPatients": null,
+      "communityOutreach": null,
+      "mobileDentalClinic": null
+    },
+    "2026-12-17": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 231,
+      "revisitPatients": 80,
+      "inPatients": null,
+      "communityOutreach": null,
+      "mobileDentalClinic": null
+    },
+    "2026-12-18": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 236,
+      "revisitPatients": 77,
+      "inPatients": null,
+      "communityOutreach": null,
+      "mobileDentalClinic": null
     }
   },
   "monthlyDepartments": {
