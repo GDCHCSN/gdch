@@ -437,7 +437,7 @@
       "newPatients": 265,
       "revisitPatients": 79,
       "inPatients": null,
-      "communityOutreach": null,
+      "communityOutreach": 4,
       "mobileDentalClinic": null
     },
     "2026-12-16": {
@@ -445,7 +445,7 @@
       "newPatients": 267,
       "revisitPatients": 78,
       "inPatients": null,
-      "communityOutreach": null,
+      "communityOutreach": 2,
       "mobileDentalClinic": null
     },
     "2026-12-17": {
@@ -453,7 +453,7 @@
       "newPatients": 231,
       "revisitPatients": 80,
       "inPatients": null,
-      "communityOutreach": null,
+      "communityOutreach": 3,
       "mobileDentalClinic": null
     },
     "2026-12-18": {
@@ -462,6 +462,22 @@
       "revisitPatients": 77,
       "inPatients": null,
       "communityOutreach": null,
+      "mobileDentalClinic": null
+    },
+    "2026-12-19": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 199,
+      "revisitPatients": 41,
+      "inPatients": null,
+      "communityOutreach": 17,
+      "mobileDentalClinic": null
+    },
+    "2026-12-21": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 306,
+      "revisitPatients": 73,
+      "inPatients": null,
+      "communityOutreach": 28,
       "mobileDentalClinic": null
     }
   },
