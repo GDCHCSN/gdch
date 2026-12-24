@@ -479,6 +479,22 @@
       "inPatients": null,
       "communityOutreach": 28,
       "mobileDentalClinic": null
+    },
+    "2026-12-22": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 261,
+      "revisitPatients": 78,
+      "inPatients": null,
+      "communityOutreach": 26,
+      "mobileDentalClinic": null
+    },
+    "2026-12-23": {
+      "cprTimings": "8:30 AM - 12:30 PM; 01:00 PM - 04:30 PM",
+      "newPatients": 217,
+      "revisitPatients": 70,
+      "inPatients": null,
+      "communityOutreach": 27,
+      "mobileDentalClinic": null
     }
   },
   "monthlyDepartments": {
